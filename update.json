@@ -1,6 +1,6 @@
 {
-  "notes": "黄豆短剧 10 个实测镜像自动切换 · 加密签名直通", 
-  "version": "6.9.38", 
+  "notes": "fix Huangdou sign path, failover and visible error", 
+  "version": "6.9.39", 
   "file": "XPINKDownloader.ipa", 
-  "size": 507687
+  "size": 508382
 }

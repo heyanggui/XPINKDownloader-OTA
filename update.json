@@ -1,6 +1,6 @@
 {
-  "notes": "更新官方发布页 14 条有效线路；新增网址列表可点开网页；下拉刷新切换线路", 
-  "version": "6.9.40", 
-  "file": "XPINKDownloader.ipa", 
-  "size": 512186
+  "notes": "修复黄豆短剧协议：AES-256 密钥、MD5 签名、v2 列表接口；修复空消息 HMAC 返回全 0 导致的密钥派生错误；播放链路已实测可解密",
+  "version": "6.9.41",
+  "file": "XPINKDownloader.ipa",
+  "size": 513042
 }

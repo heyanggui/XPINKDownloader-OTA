@@ -1,6 +1,6 @@
 {
-  "notes": "fix Huangdou sign path, failover and visible error", 
-  "version": "6.9.39", 
+  "notes": "更新官方发布页 14 条有效线路；新增网址列表可点开网页；下拉刷新切换线路", 
+  "version": "6.9.40", 
   "file": "XPINKDownloader.ipa", 
-  "size": 508382
+  "size": 512186
 }

@@ -1,6 +1,6 @@
 {
-  "version": "6.9.35",
-  "notes": "翻页/缓冲控件不再闪现 · 首帧直显无过渡 · 在线更新测试",
-  "file": "XPINKDownloader.ipa",
-  "size": 464483
+  "notes": "黄豆短剧回归 · 加密签名直通 · 站点轮换与在线更新", 
+  "version": "6.9.37", 
+  "file": "XPINKDownloader.ipa", 
+  "size": 507086
 }

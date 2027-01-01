@@ -1,6 +1,6 @@
 {
-  "notes": "修复黄豆短剧协议（AES-256 密钥派生、MD5 签名、v2 列表接口、空消息 HMAC 全 0 bug）；播放链路已实测：enc.key 16B 与 hls_key 一致，首片解密后 14867/14867 个 TS 同步字节全对；更新源改为实时代理优先，IPA 跟随命中源，避免 CDN 旧缓存导致更新不到位",
-  "version": "6.9.42",
+  "version": "6.9.43",
+  "notes": "黄豆短剧改用与全站一致的全屏连播播放器，新增底部横向选集条；空栏目改按 code/nav_code 兜底；播放地址失败换新 requestId 重试最多 2 次。",
   "file": "XPINKDownloader.ipa",
-  "size": 513319
+  "size": 517554
 }

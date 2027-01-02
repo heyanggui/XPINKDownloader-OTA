@@ -1,6 +1,6 @@
 {
-  "notes": "删除「黄豆」与「黄豆·其他」两个站点（会员/试看片源播不了）。现在只剩 3 个站：XPINK、GetAV、Twi，点左上角 Logo 切换。",
-  "version": "6.9.48",
+  "version": "6.9.49",
   "file": "XPINKDownloader.ipa",
-  "size": 471390
+  "size": 472044,
+  "notes": "巨魔直装修复：更新不再退回浏览器下载，IPA 直链改用稳定版本参数。若点更新弹出系统放大器，请在巨魔 设置 → 高级设置 打开 URL Scheme Enabled 并 Rebuild Now。"
 }
